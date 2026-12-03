@@ -1,0 +1,9 @@
+title: Lenny Pribadi | Web & iOS Developer
+description: Web and iOS development portfolio of Lenny Pribadi.
+url: "https://orenzlover.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+exclude:
+  - README.md
+  - documents/README.md

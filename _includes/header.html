@@ -1,0 +1,13 @@
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="/" aria-label="Lenny Pribadi home">lenny<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" data-menu-toggle><span></span><span></span><span></span><b class="sr-only">Toggle navigation</b></button>
+    <nav class="nav-links" id="site-navigation" aria-label="Main navigation">
+      <a href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a>
+      <a href="/web/" {% if page.url contains '/web' %}aria-current="page"{% endif %}>Web Development</a>
+      <a href="/ios/" {% if page.url contains '/ios' %}aria-current="page"{% endif %}>iOS Development</a>
+      <a href="/about/" {% if page.url contains '/about' %}aria-current="page"{% endif %}>About</a>
+    </nav>
+    <a class="nav-contact" href="mailto:lenny.pribadi@gmail.com">Let's talk <span>↗</span></a>
+  </div>
+</header>

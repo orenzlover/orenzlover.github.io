@@ -1,0 +1,9 @@
+CV PLACEHOLDER
+
+Your previous CV is intentionally not included in this portfolio build.
+When your updated PDF is ready:
+1. Copy the new PDF into this folder.
+2. Rename it to CV.pdf.
+3. In index.html and about/index.html, add or update the CV link if you want a visible download button.
+
+The About page currently displays “CV coming soon” to avoid a broken download link.
